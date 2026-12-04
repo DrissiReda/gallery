@@ -1,5 +1,0 @@
-FROM ghcr.io/open-noodle/gallery-server@sha256:08b9818252bdef75eb599d7db6a97080cbd399056c6ee2787403e8310f234734
-USER root
-RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates \
-    && rm -rf /var/lib/apt/lists/*
-ENV NODE_OPTIONS=--use-openssl-ca
